@@ -3,7 +3,7 @@
 ### Técnico Universitario en Programación | Desarrollador Full Stack 💻
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1b6b70,100:208b90&height=180&section=header&text=Lucas%20Martín%20Moré&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Angular%20%E2%80%A2%20NestJS%20%E2%80%A2%20TypeScript&descAlignY=60&descSize=16" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1b6b70,100:208b90&height=180&section=header&text=Lucas%20Martín%20More&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Angular%20%E2%80%A2%20NestJS%20%E2%80%A2%20TypeScript&descAlignY=60&descSize=16" width="100%" />
 </p>
 
 <p align="center">
