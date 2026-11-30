@@ -14,7 +14,7 @@
   <a href="https://www.linkedin.com/in/lucasmartinmore" target="_blank">
     <img src="https://img.shields.io/badge/CONECTAR-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:lucasmoremartin@gmail.com">
+  <a href="https://mail.google.com/mail/?view=cm&to=lucasmoremartin@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
@@ -160,7 +160,7 @@ class Developer {
   <a href="https://www.linkedin.com/in/lucasmartinmore" target="_blank">
     <img src="https://img.shields.io/badge/CONECTAR%20EN%20LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="Conectar en LinkedIn" />
   </a>
-  <a href="mailto:lucasmoremartin@gmail.com">
+  <a href="https://mail.google.com/mail/?view=cm&to=lucasmoremartin@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/ENVIAR%20EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Enviar Email" />
   </a>
 </p>
